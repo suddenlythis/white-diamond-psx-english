@@ -4,10 +4,10 @@ An unofficial fan translation patch for **White Diamond** (ホワイトダイア
 It contains only the changes to the game's disc image, not the game: you need your own
 disc image of **White Diamond (Japan)**.
 
-White Diamond is a fantasy romance RPG. Ralph, a newly made knight, has two months in a
-neighbouring kingdom, a promise to his king to be home when they end, and a legend of a Black
-Dragon coming back to life. How he spends those two months, and with whom, decides how the
-story ends.
+White Diamond is a fantasy romance action RPG with dating mechanics. Ralph, a newly made
+knight, has two months in a neighbouring kingdom, a promise to his king to be home when they
+end, and a legend of a Black Dragon coming back to life. How he spends those two months, and
+with whom, decides how the story ends.
 
 **[Download the patch (v1.0)](https://github.com/suddenlythis/white-diamond-psx-english/releases/tag/v1.0)**
  · [How to install](INSTALL.md) · [Checksums](SHA1SUMS.txt)
