@@ -1,7 +1,7 @@
 White Diamond (PlayStation) - English translation v1.0 - SHA-1 checksums
 
 The release download
-2aecc217278e52d059caab8e9dcda6a1f66d23c5  WhiteDiamond-EN-v1.0.zip
+fe3d6cb3e2cb1924928afa391fac3f4abdf8dad7  WhiteDiamond-EN-v1.0.zip
 
 Files inside the zip
 70ca0f349423f976866051ccdcad0d75c509c358  WhiteDiamond-EN-v1.0.xdelta

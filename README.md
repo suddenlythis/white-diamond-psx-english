@@ -27,7 +27,7 @@ Version 1.0: the script, the menus and the pictures with text are translated.
 | Dialogue and narration | Done | All of it: the main story, all eight heroines' events and endings, the townsfolk's day-by-day lines, the Guild jobs and the dungeons. About 41,400 text boxes |
 | Menus and system text | Done | Status, equipment, items, options, the heroine profiles, save and load, shops, the Guild counter, the world map, the memory-card messages |
 | Items, monsters and places | Done | Every item, weapon, armor and gem with its description, every monster and every place name. About 1,900 strings in all |
-| Pictures with text | Done | 58 pictures redrawn in English: the title menu, the menu headings and tabs, the status page labels, the date banner and the date card shown when the time of day changes |
+| Pictures with text | Done | 58 pictures redrawn in English: the title screen and its menu, the menu headings and tabs, the status page and profile labels, the hint lines, the date banner, the date card, and the staff roll with every heading and name |
 | Memory card | Done | The save title shows in English in the console's memory card screen |
 | Tested on | DuckStation | Not tested on real hardware. See [Technical](#technical) |
 
@@ -138,10 +138,11 @@ AI was used to assist with the code and translation.
   profiles, save and load, and the memory-card messages.
 - Item, weapon, armor and gem names and descriptions, monster names, place names and the
   date displays.
-- Pictures with text, redrawn in English: the title screen's menu, the headings and tabs of
+- Pictures with text, redrawn in English: the title screen's menu (the katakana subtitle under
+  the logo was removed, since the logo already reads "White Diamond"), the headings and tabs of
   the status menu, the profile, option, save and load screens, the labels of the status page,
-  the date banner on the field screen, the date card shown when the time of day changes, and
-  the staff roll.
+  the hint line "Cancel button: back", the date banner on the field screen, the date card shown
+  when the time of day changes, and the staff roll with all its headings and names.
 - The save title in the console's memory card screen.
 
 ## What was changed in the game
