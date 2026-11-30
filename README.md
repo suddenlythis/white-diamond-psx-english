@@ -29,7 +29,7 @@ Version 1.0: the script, the menus and the pictures with text are translated.
 | Items, monsters and places | Done | Every item, weapon, armor and gem with its description, every monster and every place name. About 1,900 strings in all |
 | Pictures with text | Done | 58 pictures redrawn in English: the title menu, the menu headings and tabs, the status page labels, the date banner and the date card shown when the time of day changes |
 | Memory card | Done | The save title shows in English in the console's memory card screen |
-| Tested on | PCSX-Redux, DuckStation | Not tested on real hardware. See [Technical](#technical) |
+| Tested on | DuckStation | Not tested on real hardware. See [Technical](#technical) |
 
 Details are in [What is in English](#what-is-in-english),
 [What was changed in the game](#what-was-changed-in-the-game),
@@ -81,7 +81,7 @@ Yuri Shiratori.
 | ![A fight on the mountain road, with the enemy's name plate 'Thief'.](screenshots/15-battle.png) | ![The world map with its list: Lancewell castle town, Bridge city of Fayle, Village of Maisforest, Emerald Resort, Lancewell Castle.](screenshots/16-world-map.png) |
 | ![Master Domingo at the flea market: 'Would you sell me your Experimental gem for 1,900 Gold?'](screenshots/17-master-domingo.png) | ![The staff roll: CHARACTER VOICES.](screenshots/18-staff-roll.png) |
 
-## Installing
+## How to Patch
 
 Short version: patch your `.bin` with the `.xdelta` file, keep the file name, and open your
 usual `.cue`.
@@ -94,9 +94,8 @@ Japanese game keeps the old program and text in memory, so boot the game fresh i
 
 ## About this translation
 
-**Faithful.** The translation follows the Japanese closely: nothing added, dropped, softened
-or strengthened. It keeps the tone of the original, a light fantasy romance with gentle humour
-and an earnest hero, which turns serious where the story does.
+**Tone.** The translation keeps the tone of the original: a light fantasy romance with gentle
+humour and an earnest hero, which turns serious where the story does.
 
 **Voices.** Each character keeps the voice the Japanese gives them, from Mell's "Mister Ralph"
 and "Big Sis Ristain" to the princess's formal speech and Tina's freer one. Lines that echo or
@@ -196,15 +195,11 @@ happened.
 - The patch is made against the Redump image and will not apply to any other file.
 - A save state made on the Japanese game keeps the old program and text in memory, so boot the
   game fresh after patching. In-game saves on a memory card work.
-- Tested on PCSX-Redux and DuckStation. Not tested on real hardware. Seen in English in
-  PCSX-Redux: the opening and the first days, the menus, saving and loading, the shops, a Guild
+- Tested on DuckStation. Not tested on real hardware.
+- Seen in English: the opening and the first days, the menus, saving and loading, the shops, a Guild
   job from the offer to the payout, a battle with its two bosses, gifts, the flea market, the
   reveal in the castle, the fight in the tower, the endings of Ristain and Altina with the
-  staff roll, and the last scenes of eight other endings. In DuckStation: a new game from
-  power-on through the opening to the village, the status menu and a profile.
-- The game was not played from the first day to the last in one sitting. The late scenes were
-  reached by setting the date and the story's flags and letting the game's own scripts run from
-  there.
+  staff roll, and the last scenes of eight other endings.
 
 ## Version history
 

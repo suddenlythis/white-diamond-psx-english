@@ -16,7 +16,7 @@ own disc image of White Diamond (Japan), the Redump version.
   With any other file the patch refuses to apply.
 - xdelta3, or a front end for it such as Delta Patcher or xdelta UI. Rom Patcher JS in a web
   browser also applies `.xdelta` files. The download does not include a patching program.
-- A PlayStation emulator. Tested in PCSX-Redux and DuckStation. Not tested on real hardware.
+- A PlayStation emulator. Tested in DuckStation. Not tested on real hardware.
 
 ## What is in the zip
 
