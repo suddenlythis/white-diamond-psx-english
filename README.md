@@ -42,6 +42,7 @@ Details are in [What is in English](#what-is-in-english),
 | Released | 25 November 1999, Japan only |
 | Publisher | Escot |
 | Developer | Dual (PlayStation version), from the 1997 Windows game by SystemSoft and Studio Tron |
+| Character art | Kia Asamiya (character refinement, as the staff roll credits him) |
 | Platform | PlayStation |
 | Product code | SLPS-02352 |
 | Disc | [Redump entry](http://redump.org/disc/45918/) |
