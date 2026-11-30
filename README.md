@@ -56,11 +56,13 @@ He has two months in Lancewell ahead of him, the Month of the Lion and the Month
 and a promise to his king to be home when they end. Behind the attack lies an old legend: a
 Black Dragon, a White Dragon, and the four knights who sealed one with the help of the other.
 
-**How it plays.** Each day has a morning, an afternoon and a night, and the week has seven
-days named after colours. You walk the village, the castle town and the country around them,
-talk to people, and take jobs from the Adventurers' Guild that send you into forests, ruins and
-caves to fight in real time with sword and gem magic. Eight young women live their own lives on
-the same calendar: who you visit, what you say and what you give them decide who comes to trust
+**How it plays.** Each day has a morning, an afternoon and a night, and the week has seven days
+named after colours. What happens depends on the day and the time of day: people are in
+different places and have different things to say, and events happen only on certain days and
+at certain times. You walk the village, the castle town and the country around them, talk to
+people, and take jobs from the Adventurers' Guild that send you into forests, ruins and caves
+to fight in real time with sword and gem magic. Eight young women live their own lives on the
+same calendar: who you visit, what you say and what you give them decide who comes to trust
 you, and each of them has her own story and her own endings.
 
 **The heroines.** Ristain of the flower garden, Claire the young archaeologist, Mell of the
