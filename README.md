@@ -78,8 +78,9 @@ Yuri Shiratori.
 | ![The village of Maisforest with the date banner 'Day 1'.](screenshots/09-maisforest.png) | ![The date card shown when the time of day changes: Lion 22, White, p.m.](screenshots/10-date-card.png) |
 | ![A gift: 'Gave Ristain a gift: Flower seedlings.'](screenshots/11-gift.png) | ![The Adventurers' Guild counter: 'What's Guild work?', 'What jobs are there?', 'Leave the Guild'.](screenshots/12-guild-counter.png) |
 | ![Sophie at the Guild: 'A job you could manage... right now, the bandits are about it.'](screenshots/13-guild-offer.png) | ![The weapon shop's list, from Short Sword 400G to Leather Robe 1,500G, and 'Don't buy anything'.](screenshots/14-weapon-shop.png) |
-| ![A fight on the mountain road, with the enemy's name plate 'Thief'.](screenshots/15-battle.png) | ![The world map with its list: Lancewell castle town, Bridge city of Fayle, Village of Maisforest, Emerald Resort, Lancewell Castle.](screenshots/16-world-map.png) |
-| ![Master Domingo at the flea market: 'Would you sell me your Experimental gem for 1,900 Gold?'](screenshots/17-master-domingo.png) | ![The staff roll: CHARACTER VOICES.](screenshots/18-staff-roll.png) |
+| ![Ralph swings his sword at a Bandit on the mountain road, with the enemy's name plate 'Bandit'.](screenshots/15-battle.png) | ![The world map with its list: Lancewell castle town, Bridge city of Fayle, Village of Maisforest, Emerald Resort, Lancewell Castle.](screenshots/16-world-map.png) |
+| ![Master Domingo at his desk in the trading post: 'Would you sell me your Experimental gem for 1,900 Gold?', with Sell / Never mind.](screenshots/17-master-domingo.png) | ![The staff roll: CHARACTER VOICES.](screenshots/18-staff-roll.png) |
+| ![Ralph raises his sword against a Bandit.](screenshots/19-battle-bandits.png) | ![The boss Brun on the mountain road, with Ralph's HP running low.](screenshots/20-boss.png) |
 
 ## How to Patch
 
